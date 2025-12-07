@@ -1,0 +1,231 @@
+
+    .content-wrapper {
+        padding: 40px 35px;
+    }
+
+    .page-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 30px;
+        border-radius: 12px;
+        margin-bottom: 30px;
+        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+   .page-header h2 {
+        margin: 0;
+        font-size: 32px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .page-header p {
+        color: #666;
+        margin-top: 8px;
+        font-size: 15px;
+    }
+
+    /* SEARCH BAR */
+    .search-container {
+        margin-bottom: 30px;
+        display: flex;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .search-input {
+        flex: 1;
+        padding: 12px 20px 12px 45px;
+        border: 2px solid #e0e0e0;
+        border-radius: 10px;
+        font-size: 15px;
+        transition: all 0.3s ease;
+    }
+
+    .search-input:focus {
+        outline: none;
+        border-color: #4facfe;
+        box-shadow: 0 0 0 3px rgba(79, 172, 254, 0.1);
+    }
+
+    .search-icon {
+        position: relative;
+        margin-right: -40px;
+        z-index: 1;
+        color: #999;
+        margin-left: 15px;
+    }
+
+    /* COLLEGE CARDS GRID */
+    .colleges-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+        gap: 25px;
+    }
+
+    .college-card {
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        cursor: pointer;
+        text-decoration: none;
+        color: inherit;
+        display: block;
+    }
+
+    .college-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .college-card-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 25px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .college-card-header.engineering {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    }
+
+    .college-card-header.computer-studies {
+        background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    }
+
+    .college-card-header.business-administration {
+        background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+    }
+
+    .college-card-header.arts-sciences {
+        background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+    }
+
+    .college-card-header.education {
+        background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+    }
+
+    .college-card-header.agriculture {
+        background: linear-gradient(135deg, #92fe9d 0%, #00c9ff 100%);
+    }
+
+    .college-icon {
+        font-size: 40px;
+        opacity: 0.9;
+    }
+
+    .college-title {
+        flex: 1;
+    }
+
+    .college-title h3 {
+        margin: 0;
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    .college-title p {
+        margin: 5px 0 0 0;
+        font-size: 13px;
+        opacity: 0.9;
+    }
+
+    .college-card-body {
+        padding: 20px 25px;
+    }
+
+    .college-stats {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 15px;
+    }
+
+    .stat-item {
+        text-align: center;
+    }
+
+    .stat-number {
+        font-size: 24px;
+        font-weight: 700;
+        color: #667eea;
+        display: block;
+    }
+
+    .stat-label {
+        font-size: 12px;
+        color: #666;
+        text-transform: uppercase;
+        margin-top: 5px;
+    }
+
+    .college-card-footer {
+        padding: 15px 25px;
+        background: #f8f9fa;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-top: 1px solid #e0e0e0;
+    }
+
+    .view-details {
+        color: #667eea;
+        font-weight: 600;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .college-card:hover .view-details i {
+        transform: translateX(3px);
+    }
+
+    .view-details i {
+        transition: transform 0.3s ease;
+    }
+
+    /* EMPTY STATE */
+    .empty-state {
+        text-align: center;
+        padding: 60px 20px;
+        color: #999;
+    }
+
+    .empty-state i {
+        font-size: 64px;
+        margin-bottom: 20px;
+        opacity: 0.3;
+    }
+
+    .empty-state h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+        color: #666;
+    }
+
+    /* Empty college badge */
+    .empty-badge {
+        display: inline-block;
+        background: rgba(255, 255, 255, 0.2);
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 11px;
+        font-weight: 600;
+        text-transform: uppercase;
+        margin-top: 5px;
+    }
+
+    @media (max-width: 768px) {
+        .colleges-grid {
+            grid-template-columns: 1fr;
+        }
+    }

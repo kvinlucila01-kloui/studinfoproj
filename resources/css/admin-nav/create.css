@@ -1,0 +1,377 @@
+
+    .content-wrapper {
+        padding: 40px 35px;
+    
+    }
+
+    /* BREADCRUMB */
+    .breadcrumb-container {
+        margin-bottom: 25px;
+    }
+
+    .breadcrumb {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 14px;
+        color: #666;
+    }
+
+    .breadcrumb a {
+        color: #4facfe;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .breadcrumb a:hover {
+        text-decoration: underline;
+    }
+
+    .breadcrumb-separator {
+        color: #ccc;
+    }
+
+    /* PAGE HEADER */
+    .page-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 30px;
+        border-radius: 12px;
+        margin-bottom: 30px;
+        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    }
+
+    .page-header h2 {
+        margin: 0;
+        font-size: 32px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .page-header p {
+        margin: 10px 0 0 0;
+        font-size: 15px;
+        opacity: 0.9;
+    }
+
+    /* SECTION CARD */
+    .section-box {
+        background: #fff;
+        border-radius: 12px;
+        margin-bottom: 28px;
+        box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        overflow: visible;
+    }
+
+    .section-header {
+        padding: 18px 25px;
+        font-size: 18px;
+        font-weight: 700;
+        background: #f8f9fa;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border-left: 5px solid #bfbfbf;
+    }
+
+    .section-header span.icon {
+        opacity: 0.7;
+        font-size: 20px;
+    }
+
+    /* DEFAULT GRID */
+    .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+    }
+
+    @media(max-width: 991px) { .grid-3 { grid-template-columns: repeat(2, 1fr); } }
+    @media(max-width: 680px) { .grid-3 { grid-template-columns: 1fr; } }
+
+    /* FIX FOR EMAIL + PASSWORD */
+    .grid-2-account {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 22px;
+    }
+
+    @media(max-width: 680px) { .grid-2-account { grid-template-columns: 1fr; } }
+
+    /* INPUT ICON */
+    .input-group {
+        position: relative;
+        margin-top: 20px;
+    }
+
+    .input-icon {
+        position: absolute;
+        left: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        opacity: 0.55;
+        font-size: 17px;
+        pointer-events: none;
+        z-index: 1;
+    }
+
+    .floating-label {
+        position: absolute;
+        top: 12px;
+        left: 40px;
+        font-size: 14px;
+        color: #777;
+        transition: 0.2s;
+        pointer-events: none;
+        z-index: 1;
+    }
+
+    input:focus + .floating-label,
+    input:not(:placeholder-shown) + .floating-label,
+    select:focus + .floating-label,
+    select:not([value=""]) + .floating-label {
+        top: -8px;
+        left: 5px;
+        font-size: 12px;
+        background: #fff;
+        padding: 0 4px;
+        color: #4facfe;
+        font-weight: 600;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 12px 12px 12px 38px;
+        border: 2px solid #e0e0e0;
+        border-radius: 8px;
+        font-size: 15px;
+        background: #fff;
+        transition: all 0.3s ease;
+    }
+
+    input:focus, select:focus {
+        border-color: #4facfe;
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(79, 172, 254, 0.1);
+    }
+
+    .btn-row {
+        display: flex;
+        justify-content: flex-end;
+        gap: 12px;
+        margin-top: 30px;
+    }
+
+    .btn-cancel {
+        background: #9ca3af;
+        color: #fff;
+        border: none;
+        padding: 12px 26px;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.3s ease;
+    }
+
+    .btn-cancel:hover {
+        background: #8b8f96;
+        transform: translateY(-2px);
+    }
+
+    .btn-submit {
+        background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        color: #fff;
+        border: none;
+        padding: 12px 26px;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-weight: 600;
+    }
+
+    .btn-submit:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(79, 172, 254, 0.3);
+    }
+
+    .btn-submit:disabled {
+        background: #ccc;
+        cursor: not-allowed;
+        transform: none;
+    }
+
+    /* PASSWORD TOGGLE */
+    .password-toggle {
+        position: absolute;
+        right: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        opacity: 0.60;
+        font-size: 18px;
+        z-index: 3;
+        transition: opacity 0.2s ease;
+    }
+
+    .password-toggle:hover {
+        opacity: 0.9;
+    }
+
+    /* PASSWORD INPUT WITH STRENGTH BAR */
+    .password-input-wrapper {
+        position: relative;
+        width: 100%;
+    }
+
+    .password-input-wrapper input {
+        padding-right: 45px;
+    }
+
+    /* STRENGTH BAR INSIDE INPUT - AT THE BOTTOM */
+    .strength-bar-inside {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: transparent;
+        border-radius: 0 0 6px 6px;
+        overflow: hidden;
+        pointer-events: none;
+    }
+
+    .strength-bar-fill {
+        height: 100%;
+        width: 0%;
+        transition: width 0.3s ease, background-color 0.3s ease;
+        border-radius: 0 0 6px 6px;
+    }
+
+    .strength-bar-fill.fill-1 { background: #ff4d4d; width: 25%; }
+    .strength-bar-fill.fill-2 { background: #ff914d; width: 50%; }
+    .strength-bar-fill.fill-3 { background: #ffe04d; width: 75%; }
+    .strength-bar-fill.fill-4 { background: #10b981; width: 100%; }
+
+    /* PASSWORD STRENGTH TEXT */
+    .password-strength-text {
+        position: absolute;
+        right: 50px;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 12px;
+        font-weight: 600;
+        pointer-events: none;
+        z-index: 2;
+    }
+
+    /* POPUP REQUIREMENTS BOX */
+    .password-popup {
+        position: absolute;
+        top: calc(100% + 8px);
+        left: 0;
+        width: 100%;
+        min-width: 320px;
+        max-width: 400px;
+        background: #fff;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        padding: 16px;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+        z-index: 1000;
+        display: none;
+    }
+
+    .password-popup::before {
+        content: '';
+        position: absolute;
+        top: -8px;
+        left: 20px;
+        width: 0;
+        height: 0;
+        border-left: 8px solid transparent;
+        border-right: 8px solid transparent;
+        border-bottom: 8px solid #e0e0e0;
+    }
+
+    .password-popup::after {
+        content: '';
+        position: absolute;
+        top: -7px;
+        left: 21px;
+        width: 0;
+        height: 0;
+        border-left: 7px solid transparent;
+        border-right: 7px solid transparent;
+        border-bottom: 7px solid #fff;
+    }
+
+    .password-popup-title {
+        font-weight: 700;
+        font-size: 14px;
+        margin-bottom: 12px;
+        color: #333;
+    }
+
+    .password-popup div.req-item {
+        margin-bottom: 8px;
+        font-size: 13px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: #555;
+    }
+
+    /* SHOW WHEN FOCUSED */
+    .input-group.password-field:focus-within .password-popup {
+        display: block;
+    }
+
+    .req-icon {
+        font-size: 16px;
+        min-width: 16px;
+    }
+
+    /* VALIDATION ERROR MESSAGE */
+    .validation-error {
+        color: #ef4444;
+        font-size: 13px;
+        margin-top: 8px;
+        display: none;
+        padding: 8px 12px;
+        background: #fef2f2;
+        border-left: 3px solid #ef4444;
+        border-radius: 4px;
+    }
+
+    .validation-error.show {
+        display: block;
+    }
+
+    /* Ensure section content doesn't clip the popup */
+    .section-content {
+        position: relative;
+        overflow: visible;
+        padding: 25px;
+    }
+
+
+      /* Loading state for selects */
+    select:disabled {
+        background-color: #f5f5f5;
+        cursor: not-allowed;
+        opacity: 0.6;
+    }
+
+    /* Style for readonly zip code */
+    input[readonly] {
+        background-color: #f9f9f9;
+        cursor: not-allowed;
+    }
+

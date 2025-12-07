@@ -1,0 +1,361 @@
+
+    .content-wrapper {
+        padding: 40px 35px;
+    }
+
+    /* BREADCRUMB */
+    .breadcrumb-container {
+        margin-bottom: 25px;
+    }
+
+    .breadcrumb {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 14px;
+        color: #666;
+    }
+
+    .breadcrumb a {
+        color: #764ba2;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        transition: .2s ease;
+    }
+
+    .breadcrumb a:hover {
+        text-decoration: underline;
+        color: #5b3e92;
+    }
+
+    .breadcrumb-separator {
+        color: #ccc;
+    }
+
+    /* PAGE HEADER */
+    .page-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 30px;
+        border-radius: 12px;
+        margin-bottom: 30px;
+        box-shadow: 0 4px 18px rgba(118, 75, 162, 0.35);
+        transition: transform 0.25s ease;
+    }
+
+    .page-header:hover {
+        transform: translateY(-2px);
+    }
+
+    .page-header h2 {
+        margin: 0;
+        font-size: 32px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .page-header p {
+        margin: 10px 0 0 0;
+        font-size: 15px;
+        opacity: 0.95;
+    }
+
+    /* SECTION CARD */
+    .section-box {
+        background: #fff;
+        border-radius: 14px;
+        margin-bottom: 28px;
+        box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+        transition: 0.25s ease;
+    }
+
+    .section-box:hover {
+        box-shadow: 0 6px 22px rgba(118, 75, 162, 0.18);
+    }
+
+    .section-header {
+        padding: 18px 25px;
+        font-size: 18px;
+        font-weight: 700;
+        background: #f8f9fa;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border-left: 5px solid #764ba2;
+        border-radius: 14px 14px 0 0;
+    }
+
+    .section-header span.icon {
+        opacity: 0.75;
+        font-size: 20px;
+    }
+
+    .section-content {
+        position: relative;
+        overflow: visible;
+        padding: 25px;
+    }
+
+    /* GRID LAYOUT */
+    .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+    }
+
+    @media(max-width: 991px) { .grid-3 { grid-template-columns: repeat(2, 1fr); } }
+    @media(max-width: 680px) { .grid-3 { grid-template-columns: 1fr; } }
+
+    .grid-2-account {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 22px;
+    }
+
+    @media(max-width: 680px) { .grid-2-account { grid-template-columns: 1fr; } }
+
+    /* INPUT GROUP */
+    .input-group {
+        position: relative;
+        margin-top: 20px;
+    }
+
+    .input-icon {
+        position: absolute;
+        left: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        opacity: 0.55;
+        font-size: 17px;
+        pointer-events: none;
+        z-index: 1;
+    }
+
+    /* FLOATING LABEL */
+    .floating-label {
+        position: absolute;
+        top: 12px;
+        left: 40px;
+        font-size: 14px;
+        color: #777;
+        transition: 0.2s;
+        pointer-events: none;
+        z-index: 1;
+    }
+
+    input:focus + .floating-label,
+    input:not(:placeholder-shown) + .floating-label,
+    select:focus + .floating-label,
+    select:not([value=""]) + .floating-label {
+        top: -8px;
+        left: 5px;
+        font-size: 12px;
+        background: #fff;
+        padding: 0 4px;
+        color: #764ba2;
+        font-weight: 600;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 12px 12px 12px 38px;
+        border: 2px solid #e0e0e0;
+        border-radius: 10px;
+        font-size: 15px;
+        background: #fff;
+        transition: all 0.3s ease;
+    }
+
+    input:focus, select:focus {
+        border-color: #764ba2;
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(118, 75, 162, 0.15);
+    }
+
+
+    /* BUTTONS */
+    .btn-row {
+        display: flex;
+        justify-content: flex-end;
+        gap: 12px;
+        margin-top: 32px;
+    }
+
+    .btn-cancel {
+        background: #9ca3af;
+        color: #fff;
+        border: none;
+        padding: 12px 26px;
+        border-radius: 10px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all .25s ease;
+    }
+
+    .btn-cancel:hover {
+        background: #7b7f85;
+        transform: translateY(-2px);
+    }
+
+    .btn-submit {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: #fff;
+        border: none;
+        padding: 12px 26px;
+        border-radius: 10px;
+        font-size: 16px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: 0.25s ease;
+    }
+
+    .btn-submit:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(118, 75, 162, 0.3);
+    }
+
+    .btn-submit:disabled {
+        background: #c6c6c6;
+        cursor: not-allowed;
+        transform: none;
+    }
+
+
+    /* PASSWORD TOGGLE */
+    .password-toggle {
+        position: absolute;
+        right: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        opacity: 0.60;
+        font-size: 18px;
+        z-index: 3;
+        transition: opacity 0.2s ease;
+    }
+
+    .password-toggle:hover {
+        opacity: 0.9;
+    }
+
+    /* PASSWORD STRENGTH */
+    .password-input-wrapper {
+        position: relative;
+        width: 100%;
+    }
+
+    .password-input-wrapper input {
+        padding-right: 45px;
+    }
+
+    .strength-bar-inside {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        border-radius: 0 0 6px 6px;
+        overflow: hidden;
+        pointer-events: none;
+    }
+
+    .strength-bar-fill {
+        height: 100%;
+        width: 0%;
+        transition: width 0.3s ease, background-color 0.3s ease;
+    }
+
+    .fill-1 { background: #ff4d4d; width: 25%; }
+    .fill-2 { background: #ff914d; width: 50%; }
+    .fill-3 { background: #ffe04d; width: 75%; }
+    .fill-4 { background: #10b981; width: 100%; }
+
+    /* PASSWORD POPUP */
+    .password-popup {
+        position: absolute;
+        top: calc(100% + 8px);
+        left: 0;
+        width: 100%;
+        min-width: 320px;
+        max-width: 400px;
+        background: #fff;
+        border: 1px solid #dcdcdc;
+        border-radius: 10px;
+        padding: 16px;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+        z-index: 1000;
+        display: none;
+    }
+
+    .password-popup::before {
+        content: '';
+        position: absolute;
+        top: -8px;
+        left: 20px;
+        border-left: 8px solid transparent;
+        border-right: 8px solid transparent;
+        border-bottom: 8px solid #dcdcdc;
+    }
+
+    .password-popup::after {
+        content: '';
+        position: absolute;
+        top: -7px;
+        left: 21px;
+        border-left: 7px solid transparent;
+        border-right: 7px solid transparent;
+        border-bottom: 7px solid #fff;
+    }
+
+    .password-popup-title {
+        font-weight: 700;
+        font-size: 14px;
+        margin-bottom: 12px;
+        color: #333;
+    }
+
+    .password-popup .req-item {
+        margin-bottom: 8px;
+        font-size: 13px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: #555;
+    }
+
+    .input-group.password-field:focus-within .password-popup {
+        display: block;
+    }
+
+    /* VALIDATION ERROR */
+    .validation-error {
+        color: #ef4444;
+        font-size: 13px;
+        margin-top: 8px;
+        padding: 8px 12px;
+        background: #fef2f2;
+        border-left: 3px solid #ef4444;
+        border-radius: 6px;
+        display: none;
+    }
+
+    .validation-error.show {
+        display: block;
+    }
+
+    /* DISABLED FIELDS */
+    select:disabled {
+        background-color: #f5f5f5;
+        cursor: not-allowed;
+        opacity: 0.6;
+    }
+
+    input[readonly] {
+        background-color: #f9f9f9;
+        cursor: not-allowed;
+    }
+
